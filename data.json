@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "user_id": "umqkog4znfzzc",
+      "nickname": "用户_umqkog",
+      "spicy": {
+        "mean": 0,
+        "stddev": 1,
+        "count": 0,
+        "slope": 1,
+        "intercept": 6,
+        "calibrated": true
+      },
+      "sweet": {
+        "mean": 0,
+        "stddev": 1,
+        "count": 0,
+        "slope": 1,
+        "intercept": 26,
+        "calibrated": true
+      },
+      "sour": {
+        "mean": 0,
+        "stddev": 1,
+        "count": 0,
+        "slope": 1,
+        "intercept": -1,
+        "calibrated": true
+      },
+      "bitter": {
+        "mean": 0,
+        "stddev": 1,
+        "count": 0,
+        "slope": 1,
+        "intercept": 1,
+        "calibrated": true
+      },
+      "salty": {
+        "mean": 0,
+        "stddev": 1,
+        "count": 0,
+        "slope": 1,
+        "intercept": 47,
+        "calibrated": true
+      },
+      "created_at": "2026-06-19T09:04:19.861Z"
+    }
+  ],
+  "food_items": [],
+  "user_ratings": [],
+  "anchor_foods": [
+    {
+      "anchor_id": "A01",
+      "name": "营多拉面",
+      "description": "印尼 Indomie Goreng 原味拌面，全球销量最高的方便面，风味高度标准化",
+      "objective_spicy": 8,
+      "objective_sweet": 35,
+      "objective_sour": 3,
+      "objective_bitter": 2,
+      "objective_salty": 55,
+      "primary_dim": "salty"
+    }
+  ]
+}
